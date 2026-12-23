@@ -182,7 +182,7 @@ streamlit run dashboard/app.py
 
 Open:
 
-http://localhost:8501
+https://financial-ml-pipeline-h4del6bdqt5oskocxaoe8s.streamlit.app/
 
 The dashboard uses the benchmark results and prediction CSV files in `data/processed/`.
 
