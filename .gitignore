@@ -1,0 +1,64 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# MLflow local tracking
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+
+# Environment variables
+.env
+.env.*
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.log
+*.tmp
+
+# Raw datasets
+data/raw/
+
+# Ignore processed data by default
+data/processed/*
+!data/processed/benchmark_results.csv
+!data/processed/AAPL_baseline_predictions.csv
+!data/processed/AAPL_mlp_predictions.csv
+!data/processed/AAPL_lstm_predictions.csv
+!data/processed/AAPL_lstm_returns_predictions.csv
+!data/processed/MSFT_baseline_predictions.csv
+!data/processed/MSFT_mlp_predictions.csv
+!data/processed/MSFT_lstm_predictions.csv
+!data/processed/MSFT_lstm_returns_predictions.csv
+
+# Keep trained models and scalers
+models/*
+!models/.gitkeep
+!models/*.pth
+!models/*.joblib
+!models/*scaler*
+!models/*history*
+
+# Exclude redundant unscaled MLP artifacts
+models/*_unscaled*
+data/processed/*_unscaled*

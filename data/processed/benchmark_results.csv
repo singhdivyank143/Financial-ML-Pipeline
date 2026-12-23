@@ -1,0 +1,11 @@
+Ticker,Model,Task,MAE,RMSE,Directional_Accuracy_Percent,Naive_MAE,Naive_RMSE,Naive_Directional_Accuracy_Percent,MAE_Improvement_Percent
+AAPL,Linear Regression,Next-day price prediction,3.600438,4.921417,49.392713,3.564980,4.867027,,-0.994622
+AAPL,MLP,Next-day price prediction,6.006036,7.462316,46.558704,3.564980,4.867026,,-68.473231
+AAPL,LSTM,Next-day price prediction,31.762714,40.103192,49.797571,3.564980,4.867026,,-790.964835
+AAPL,LSTM Returns,Next-day return prediction,0.011860,0.016242,50.202429,0.011796,0.016102,,-0.541035
+AAPL,LSTM Returns,Next-day price (reconstructed),3.563129,4.896713,50.202429,3.549433,4.859578,0.000000,-0.385868
+MSFT,Linear Regression,Next-day price prediction,7.053358,9.879374,46.963563,6.977371,9.789329,,-1.089049
+MSFT,MLP,Next-day price prediction,8.413822,11.632563,48.987854,6.977369,9.789328,,-20.587316
+MSFT,LSTM,Next-day price prediction,8.831275,13.015007,57.085020,6.977369,9.789328,,-26.570267
+MSFT,LSTM Returns,Next-day return prediction,0.016518,0.023227,49.797571,0.015692,0.022317,,-5.267182
+MSFT,LSTM Returns,Next-day price (reconstructed),7.293774,10.156528,49.797571,6.951862,9.780308,0.000000,-4.918277
