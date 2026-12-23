@@ -186,6 +186,19 @@ https://financial-ml-pipeline-h4del6bdqt5oskocxaoe8s.streamlit.app/
 
 The dashboard uses the benchmark results and prediction CSV files in `data/processed/`.
 
+## Dashboard Preview
+
+The project includes an interactive Streamlit dashboard for comparing machine learning models on financial time-series prediction tasks.
+
+![Financial Time-Series Research Dashboard](docs/images/streamlit-dashboard.png)
+
+The dashboard provides:
+- Model performance metrics (MAE, RMSE and directional accuracy).
+- Benchmark comparison against a naive forecasting baseline.
+- Actual vs. predicted stock price visualizations.
+- Interactive stock and prediction-task selection.
+- Experiment tracking through MLflow.
+
 ### 7. View MLflow experiments
 
 Start the MLflow UI:
