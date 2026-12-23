@@ -192,6 +192,8 @@ The project includes an interactive Streamlit dashboard for comparing machine le
 
 ![Financial Time-Series Research Dashboard](docs/images/streamlit-dashboard.png)
 
+![Financial Time-Series Research Dashboard](docs/images/actual-vs-predicted.png)
+
 The dashboard provides:
 - Model performance metrics (MAE, RMSE and directional accuracy).
 - Benchmark comparison against a naive forecasting baseline.
@@ -202,6 +204,8 @@ The dashboard provides:
 ### 7. View MLflow experiments
 
 Start the MLflow UI:
+
+![Financial Time-Series Research Dashboard](docs/images/mlflow-experiments.png)
 
 ```bash
 mlflow ui --host 127.0.0.1 --port 5000
